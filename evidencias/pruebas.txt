@@ -1,0 +1,14 @@
+OK detencion NORMAL 8 métodos
+OK detencion ESTRES 8 métodos
+OK detencion MAL_CONDICIONADO 8 métodos
+OK deterioro NORMAL 8 métodos
+OK deterioro ESTRES 8 métodos
+OK deterioro MAL_CONDICIONADO 8 métodos
+OK oscilaciones NORMAL 5 métodos
+OK oscilaciones ESTRES 5 métodos
+OK oscilaciones MAL_CONDICIONADO 5 métodos
+OK sensores NORMAL 3 métodos
+OK sensores ESTRES 3 métodos
+OK sensores MAL_CONDICIONADO 3 métodos
+OK: Persistencia SQLite (guardar -> cerrar -> recuperar) verificada.
+OK: 12 experimentos completos recuperados de SQLite; parámetros, métodos, iteraciones y gráficos coinciden exactamente.
